@@ -2,11 +2,11 @@
 
 Dog::Dog() {
 	this->type = "Dog";
-	std::cout << "A cat was created" << std::endl;
+	std::cout << "A dog was created" << std::endl;
 }
 
 Dog::Dog(const Dog &other) : Animal(other) {
-	std::cout << "A cat copy was created" << std::endl;
+	std::cout << "A dog copy was created" << std::endl;
 }
 
 Dog& Dog::operator=(const Dog& other) {
@@ -20,5 +20,5 @@ Dog::~Dog() {
 }
 
 void Dog::makeSound() const {
-	std::cout << "Miiiiaaau" << std::endl;
+	std::cout << "Guau guau" << std::endl;
 }

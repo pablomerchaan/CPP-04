@@ -24,3 +24,11 @@ void Animal::makeSound() const {
 Animal::~Animal() {
 	std::cout << "Animal destroyed" << std::endl;
 }
+
+void Animal::setType(std::string type) {
+	this->type = type;
+}
+
+std::string Animal::getType() const {
+	return (this->type);
+}

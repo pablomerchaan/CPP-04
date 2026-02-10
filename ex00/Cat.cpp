@@ -1,6 +1,6 @@
 #include "Cat.hpp"
 
-Cat::Cat() {
+Cat::Cat() : Animal() {
 	this->type = "Cat";
 	std::cout << "A cat was created" << std::endl;
 }
